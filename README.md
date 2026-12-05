@@ -1,14 +1,6 @@
 Title:
 Simple Student Record System
 
-Member	Role
-Romero. Jonathan	Main Menu & loop/switch logic
-Musico, Dusthin	Add / View Student functions
-Fulgar, John Kevin	Search Student function
-Irinco, Vincent	Grade Calculator function
-Maruzzo, John Marc	Attendance Checker function
-Kasan, Ben	Testing, Documentation & Integration
-
 Project Description:
 A menu-driven terminal program written in C that stores and manages student information. It allows users to add records, view all students, search by ID, compute grades, and check attendance. Data is stored in memory using an array of structures during runtime.
 
