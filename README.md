@@ -27,33 +27,3 @@ Features:
 5	Attendance Checker	Computes attendance % and status (GOOD/WARNING/CRITICAL)
 6	Exit	Ends the program cleanly
 
-Flowchart:
-        ┌───────────────┐
-        │    START      │
-        └───────┬───────┘
-                ▼
-        ┌───────────────┐
-        │ Display Menu  │◄──────────────┐
-        └───────┬───────┘               │
-                ▼                       │
-        ┌───────────────┐               │
-        │ Read choice   │               │
-        └───────┬───────┘               │
-                ▼                       │
-        ┌───────────────┐               │
-        │  switch(choice)│              │
-        └───────┬───────┘               │
-   ┌────┬────┬────┼────┬────┬────┐      │
-   ▼    ▼    ▼    ▼    ▼    ▼    │      │
-  Add  View Search Grade Att. Exit      │
-   │    │    │    │    │    │            │
-   └────┴────┴────┴────┴────┤            │
-                            ▼            │
-                     choice != 6?────────┘
-                            │ (no)
-                            ▼
-                     ┌────────────┐
-                     │    STOP    │
-                     └────────────┘
-
-
